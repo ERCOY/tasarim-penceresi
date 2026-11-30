@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tasarım Penceresi</string>
+    <string name="address_hint">Bağlantı adresi (örn. 192.168.1.20:47800)</string>
+    <string name="connect">Bağlan</string>
+    <string name="disconnect">Bağlantıyı kes</string>
+    <string name="take_photo">Fotoğraf çek</string>
+    <string name="present">Tasarımı İncele</string>
+    <string name="add_paper">Ekle</string>
+    <string name="show_paper">Kâğıdı kameraya gösterin</string>
+    <string name="which_paper">Hangi kâğıdın yanındasınız?</string>
+</resources>

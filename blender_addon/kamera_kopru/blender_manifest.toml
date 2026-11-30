@@ -1,0 +1,23 @@
+schema_version = "1.0.0"
+
+id = "kamera_kopru"
+version = "1.0.0"
+name = "Tasarım Penceresi"
+tagline = "Blender tasarımını telefonda gerçek mekânın içinde gösterir"
+maintainer = "claude&ersdnz"
+type = "add-on"
+
+blender_version_min = "4.2.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+
+# OpenCV (A4 kâğıdı bulma) — PyPI'daki resmî opencv-python-headless paketi; içinden yalnız
+# video kütüphanesi (opencv_videoio_ffmpeg510_64.dll, 41 MB) çıkarıldı: eklenti video okumaz.
+platforms = ["windows-x64"]
+wheels = [
+  "./wheels/opencv_python_headless-5.1.0.95-cp37-abi3-win_amd64.whl",
+]
+
+[permissions]
+network = "Tabletten kamera konumu ve görüntüsü alır"
+files = "Tablet görüntüsünü geçici klasöre yazar"
